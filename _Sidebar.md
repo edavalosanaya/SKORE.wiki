@@ -1,2 +1,4 @@
 Home
-Installation
+---
+ - Building Hardware
+ - Installation
