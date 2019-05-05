@@ -1,11 +1,7 @@
 # Mechanical Hardware
 
-## Segment Case
+## Middle Segment Case
 
-## End Segment Cases
-
-#### 76
-
-#### 88
+## End Segment Case
 
 ## Arduino Case
