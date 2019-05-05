@@ -3,7 +3,7 @@
 Once you have installed the SKORE application, the settings of the application can be changed to operate correctly within a new local computer and match the user's preferences, such as LED colors.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/40870026/57202075-aeb5ad00-6f66-11e9-808a-1c610a4ab391.PNG" width="400"> <img src="https://user-images.githubusercontent.com/40870026/57202082-b70de800-6f66-11e9-86ff-db8520d99709.PNG" width="400">
+  <img src="https://user-images.githubusercontent.com/40870026/57202075-aeb5ad00-6f66-11e9-808a-1c610a4ab391.PNG" width="300"> <img src="https://user-images.githubusercontent.com/40870026/57202082-b70de800-6f66-11e9-86ff-db8520d99709.PNG" width="300">
 </p>
 
 The settings are divided into two categories: Path and Communication
