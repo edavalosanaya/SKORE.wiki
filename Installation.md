@@ -28,6 +28,44 @@ Here is a list of the required applications:
 
 More detailed instructions on how to install these applications can be found on their websites.
 
+# Optional Installation: Clone, & Run
+To download the entire SKORE application, including its source files, we have chosen the "clone, & run" methodology.
+
+### Clone
+To begin with the cloning of the SKORE repository, you will need the git version control system to be installed in your local computer. 
+
+Open a terminal window, and within a directory where you would like to store the SKORE source files, use this command:
+
+```
+$> git clone https://github.com/MrCodingRobot/SKORE.git
+```
+
+After downloading all these files, a new sub-directory named "SKORE" will be created.
+
+To move into this sub-directory, use this command:
+
+```
+$> cd SKORE
+```
+
+### Run
+
+To run the SKORE application, you will require a [Python 3.6.6] interpreter.
+
+Once within the SKORE directory, you need to find the main file of the application, by using this command:
+
+```
+$\SKORE> cd Software\python
+```
+
+This will take us into the sub-directory that contains all the software source code that pertains to the SKORE desktop application.
+
+To run the application (assuming you are using the python interpreter), simply run this command:
+
+```
+$\SKORE\Software\python> python skore.py
+```
+
 [Audiveris]: https://github.com/Audiveris/audiveris
 
 [MuseScore 3]: https://musescore.org/en/3.0
@@ -35,3 +73,5 @@ More detailed instructions on how to install these applications can be found on 
 [AmazingMIDI]: http://www.pluto.dti.ne.jp/~araki/amazingmidi/
 
 [AnthemScore]: https://www.lunaverus.com/
+
+[Python 3.6.6]: https://www.python.org/downloads/release/python-366/
