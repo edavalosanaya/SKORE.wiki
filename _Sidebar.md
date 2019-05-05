@@ -13,7 +13,6 @@ Hardware
 Software
 ---
  - [Installation]
- - [Setup]
  - [Settings]
  - [Main Concepts]
  - [User Interface]
@@ -37,8 +36,6 @@ https://github.com/MrCodingRobot/SKORE/wiki/Mechanical-Hardware#arduino-case
 [Arduino and LED Wiring]: https://github.com/MrCodingRobot/SKORE/wiki/Electrical-Hardware#arduino-and-led-wiring
 
 [Installation]: https://github.com/MrCodingRobot/SKORE/wiki/Installation
-
-[Setup]: https://github.com/MrCodingRobot/SKORE/wiki/Setup
 
 [Settings]: https://github.com/MrCodingRobot/SKORE/wiki/Settings
 
