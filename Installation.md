@@ -28,7 +28,7 @@ Here is a list of the required applications:
 
 More detailed instructions on how to install these applications can be found on their websites.
 
-# Optional Installation: Clone, & Run
+# Optional Installation: Clone & Run
 To download the entire SKORE application, including its source files, we have chosen the "clone, & run" methodology.
 
 ### Clone
