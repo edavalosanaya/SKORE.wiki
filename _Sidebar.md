@@ -3,8 +3,8 @@
 Hardware
 ---
  - [Electrical]
-   - [Printed Circuit Board]
    - [Arduino and LED Wiring]
+   - [Printed Circuit Board]
  - [Mechanical]
    - [Middle Segment Case]
    - [End Segment Case]
