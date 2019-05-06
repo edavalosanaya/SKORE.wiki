@@ -9,6 +9,7 @@ Hardware
  - [Electrical]
    - [Printed Circuit Board]
    - [Arduino and LED Wiring]
+ - [Assembly]
 
 Software
 ---
@@ -34,6 +35,8 @@ https://github.com/MrCodingRobot/SKORE/wiki/Mechanical-Hardware#arduino-case
 [Printed Circuit Board]: https://github.com/MrCodingRobot/SKORE/wiki/Electrical-Hardware#printed-circuit-board
 
 [Arduino and LED Wiring]: https://github.com/MrCodingRobot/SKORE/wiki/Electrical-Hardware#arduino-and-led-wiring
+
+[Assembly]: https://github.com/MrCodingRobot/SKORE/wiki/Assembly
 
 [Installation]: https://github.com/MrCodingRobot/SKORE/wiki/Installation
 
