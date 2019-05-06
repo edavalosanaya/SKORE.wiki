@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/40870026/57202359-dbb78f00-6f69-11e9-98de-dd8f27418261.png" width="900">
+</p>
+
 # The Menus
 
 The Menu Bar provides the user with the most general functions that
