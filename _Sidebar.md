@@ -2,13 +2,13 @@
 
 Hardware
 ---
+ - [Electrical]
+   - [Printed Circuit Board]
+   - [Arduino and LED Wiring]
  - [Mechanical]
    - [Middle Segment Case]
    - [End Segment Case]
    - [Arduino Case]
- - [Electrical]
-   - [Printed Circuit Board]
-   - [Arduino and LED Wiring]
  - [Assembly]
 
 Software
